@@ -1108,17 +1108,5 @@
   </div>
 </div>
 <script>
-(function(){
-  var DELAY=3000,KEY='bxp_seen',HRS=24;
-  try{var l=parseInt(localStorage.getItem(KEY))||0;if((Date.now()-l)/3600000<HRS)return;}catch(e){}
-  var bd=document.getElementById('bxp-bd');
-  function close(){bd.classList.remove('open');document.body.style.overflow='';try{localStorage.setItem(KEY,Date.now());}catch(e){}}
-  document.getElementById('bxp-x').onclick=close;
-  bd.onclick=function(e){if(e.target===bd)close();};
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-  setTimeout(function(){bd.classList.add('open');document.body.style.overflow='hidden';},DELAY);
-})();
-</script>
-<!-- End BXP Pop-up -->
 </body>
 </html>
